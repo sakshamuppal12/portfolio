@@ -8,20 +8,20 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "knitesh1123@gmail.com",
-    href: "mailto:knitesh1123@gmail.com",
+    value: "sakshamuppal3@gmail.com",
+    href: "mailto:sakshamuppal3@gmail.com",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "Nalagarh, India",
+    value: "Punjab, India",
     href: null,
   },
 ];
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com/Nitesh1123", label: "GitHub" },
-  { icon: Linkedin, href: "https://www.linkedin.com/in/nitesh-chandel/", label: "LinkedIn" },
+  { icon: Github, href: "https://github.com/sakshamuppal12", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/sakshamuppal12", label: "LinkedIn" },
   { icon: Twitter, href: "#", label: "Twitter" },
 ];
 

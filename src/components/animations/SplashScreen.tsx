@@ -29,7 +29,7 @@ export const SplashScreen = () => {
           transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
         >
           <div className="flex flex-col items-center">
-            {/* Glowing NK Logo */}
+            {/* Glowing SU Logo */}
             <motion.h1 
               className="text-6xl md:text-8xl font-black text-[#4ADE80] mb-8 tracking-tighter"
               initial={{ scale: 0.5, opacity: 0, textShadow: "0 0 0px #4ADE80" }}
@@ -44,7 +44,7 @@ export const SplashScreen = () => {
               }}
               transition={{ duration: 1.5, ease: "easeOut" }}
             >
-              NK
+              SU
             </motion.h1>
 
             {/* Loading Bar Container */}

@@ -1,25 +1,21 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Award, ExternalLink } from "lucide-react";
+import { GraduationCap, Award, ExternalLink, School } from "lucide-react";
 import { FadeInUp } from "@/components/animations/MotionWrapper";
 
 const certifications = [
   {
-    name: "Machine Learning — CipherSchools (2025)",
-    url: "https://drive.google.com/file/d/1R_3JUlNB9x-YXQUk0oEiekiCbygCIGsd/view",
+    name: "Think Design Prototype using Figma (Jun'25 – Jul'25)",
+    url: "https://drive.google.com/file/d/1tOCu7uD4dBV1Y9EMrjh-cUG9g4R1g1kp/view",
   },
   {
-    name: "Git & GitHub — CipherSchools (2025)",
-    url: "https://drive.google.com/file/d/1TxveYZxpLxoKiQNqm72JwZvl7c9NvRy0/view",
+    name: "NPTEL Cloud Computing (Jul'25 – Nov'25)",
+    url: "https://drive.google.com/file/d/1ySiNXhbhilGhjv810Z5c41yOi54AeF9n/view",
   },
   {
-    name: "Social Networks — NPTEL (2025)",
-    url: "https://drive.google.com/file/d/1K-ql5cmu_fDHi_w1z0ziSgWxR_-NXtX8/view",
-  }
+    name: "Oracle Analytics Cloud 2025 Certified Professional (Aug'25 – Sept'25)",
+    url: "https://drive.google.com/file/d/1KmoX-QwosMBqokEbwnJUDIVJLa-FxfkU/view",
+  },
 ];
-
-// Let me use exact paths for URL if the user specified them literally, or just "#" if they didn't provide the distinct file IDs. 
-// Re-reading the prompt: "Git and GitHub — CipherSchools: Set the link to open the Google Drive PDF: https://drive.google.com/file/d/NITESH_KUMAR(2).pdf — replace with the actual shareable Drive link" 
-// It looks like the user meant I should literally put the string "https://drive.google.com/file/d/NITESH_KUMAR(2).pdf" as a placeholder for them to replace later, or maybe they think that is the link structure. I will inject those exact strings.
 
 export const EducationSection = () => {
   return (
@@ -36,7 +32,7 @@ export const EducationSection = () => {
 
         <div className="flex flex-col gap-8">
           
-          {/* Degree Card */}
+          {/* Degree Card - LPU */}
           <FadeInUp delay={0.1}>
             <div className="glass rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center gap-6 relative overflow-hidden border border-border/50 group card-hover">
               <div className="p-4 rounded-2xl shrink-0 bg-primary/10">
@@ -47,19 +43,20 @@ export const EducationSection = () => {
                   Lovely Professional University
                 </h3>
                 <p className="text-muted-foreground text-sm font-medium mb-1">
-                  B.Tech Computer Science & Engineering
+                  B.Tech Computer Science & Engineering — Phagwara, Punjab
                 </p>
                 <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-primary mt-3">
-                  <span className="px-2 py-1 bg-primary/10 rounded-md">CGPA: 8.2</span>
-                  <span className="px-2 py-1 bg-primary/10 rounded-md">2023 – Present</span>
+                  <span className="px-2 py-1 bg-primary/10 rounded-md">CGPA: 8.15</span>
+                  <span className="px-2 py-1 bg-primary/10 rounded-md">Aug 2023 – Present</span>
                 </div>
               </div>
             </div>
           </FadeInUp>
 
+
           {/* Certifications Container */}
           <div>
-            <FadeInUp delay={0.2}>
+            <FadeInUp delay={0.25}>
               <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
                 <Award size={20} className="text-secondary" />
                 Certifications

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, ExternalLink, ShieldAlert, MessageSquare } from "lucide-react";
+import { Github, ExternalLink, BarChart3, CreditCard } from "lucide-react";
 import { FadeInLeft } from "@/components/animations/MotionWrapper";
 import { AnimatedCard } from "@/components/animations/AnimatedCard";
 import { LiveDemoWidget } from "@/components/animations/LiveDemoWidget";
@@ -8,40 +8,27 @@ import { MiniBarChart } from "@/components/animations/MiniBarChart";
 
 const projects = [
   {
-    iconComponent: (
-      <div className="p-3 bg-primary/10 rounded-2xl w-fit drop-shadow-[0_0_15px_hsl(var(--primary)_/_0.3)]">
-        <ShieldAlert size={36} className="text-primary" />
-      </div>
-    ),
-    title: "Intrusion Detection System",
+    iconComponent: <MiniBarChart />,
+    title: "Zomato Delivery Performance Analysis",
     description:
-      "A machine learning-based IDS using Random Forest to classify network traffic as normal or anomalous, trained on the NSL-KDD dataset. Features data preprocessing, EDA, and a Streamlit web app for interactive predictions.",
-    technologies: ["Python", "Scikit-Learn", "Pandas", "Streamlit", "Matplotlib"],
-    github: "https://github.com/Nitesh1123/Enhancing-Intrusion-Detection-Systems-Project",
+      "Performed exploratory data analysis on a Zomato delivery dataset to evaluate delivery performance and agent efficiency. Cleaned, processed, and transformed data using Python and Excel. Built a ML classification model to predict delivery success and delay risk.",
+    technologies: ["Python", "Pandas", "Matplotlib", "Scikit-learn", "Power BI", "Excel"],
+    github: "https://github.com/sakshamuppal12",
     demo: "#",
-    badgeComponent: <AnimatedBadge targetNumber={99.76} suffix="% Accuracy" />,
+    badgeComponent: <AnimatedBadge targetNumber={95} suffix="% Analysis" />,
   },
   {
     iconComponent: (
       <div className="p-3 bg-accent/10 rounded-2xl w-fit drop-shadow-[0_0_15px_hsl(var(--accent)_/_0.3)]">
-        <MessageSquare size={36} className="text-accent" />
+        <CreditCard size={36} className="text-accent" />
       </div>
     ),
-    title: "Real-Time Chat Application",
+    title: "Smart Loan + CRM System",
     description:
-      "A secure real-time chat app with user authentication, role-based access, one-to-one and group messaging via WebSockets, with online status, typing indicators, and message timestamps.",
-    technologies: ["React", "Node.js", "Express.js", "MongoDB", "WebSockets"],
-    github: "https://github.com/Nitesh1123/ChatApplication",
-    demo: "#",
-  },
-  {
-    iconComponent: <MiniBarChart />,
-    title: "Disk Scheduling Simulator",
-    description:
-      "An interactive web-based simulator for visualizing operating system disk scheduling algorithms including FCFS, SCAN, C-SCAN, and more. Features real-time algorithm visualization and performance metrics.",
-    technologies: ["JavaScript", "HTML/CSS", "Algorithms"],
-    github: "https://github.com/rai-kriti/OS",
-    demo: "https://rai-kriti.github.io/OS/",
+      "Developed a full-stack loan management and CRM system using Flask and SQL. Implemented secure user authentication and role-based access control. Integrated ML model to predict loan eligibility and default risk with interactive dashboards.",
+    technologies: ["Python", "Flask", "SQL", "Bootstrap", "Scikit-learn", "HTML"],
+    github: "https://github.com/gurveersingh25/smart-loan-crm",
+    demo: "https://smart-loan-crm-9c860c8ee5b7.herokuapp.com/",
   },
 ];
 
@@ -77,10 +64,10 @@ export const ProjectsSection = () => {
           </h2>
         </FadeInLeft>
 
-        {/* Live Demo Widget */}
-        <LiveDemoWidget />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
           {projects.map((project, index) => (
             <AnimatedCard
               key={project.title}

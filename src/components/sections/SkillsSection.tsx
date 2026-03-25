@@ -7,41 +7,44 @@ import { SkillRing } from "@/components/animations/SkillRing";
 const skillCategories = [
   {
     icon: Code2,
-    title: "Languages & Core",
+    title: "Languages",
     skills: [
-      { name: "Python", level: "Expert" },
-      { name: "SQL", level: "Advanced" },
-      { name: "JavaScript", level: "Intermediate" },
-    ],
-  },
-  {
-    icon: Brain,
-    title: "Machine Learning",
-    skills: [
-      { name: "TensorFlow/Keras", level: "Advanced" },
-      { name: "ML Algorithms", level: "Advanced" },
-      { name: "Neural Networks", level: "Intermediate" },
-      { name: "Data Preprocessing", level: "Advanced" },
-    ],
-  },
-  {
-    icon: BarChart3,
-    title: "Data & Analytics",
-    skills: [
-      { name: "Pandas/NumPy", level: "Advanced" },
-      { name: "Data Visualization", level: "Advanced" },
-      { name: "Statistical Analysis", level: "Intermediate" },
-      { name: "Power BI", level: "Intermediate" },
+      { name: "C++", level: "Advanced" },
+      { name: "JavaScript", level: "Advanced" },
+      { name: "Java", level: "Intermediate" },
+      { name: "Python", level: "Advanced" },
     ],
   },
   {
     icon: Globe,
-    title: "Web & Backend",
+    title: "Frameworks & Libraries",
     skills: [
-      { name: "React", level: "Intermediate" },
-      { name: "Node.js/Express", level: "Intermediate" },
+      { name: "React.js", level: "Advanced" },
+      { name: "Node.js", level: "Advanced" },
+      { name: "PHP", level: "Intermediate" },
+      { name: "HTML5 & CSS", level: "Advanced" },
+      { name: "Tailwind", level: "Advanced" },
+    ],
+  },
+  {
+    icon: Brain,
+    title: "Data & ML",
+    skills: [
+      { name: "Pandas", level: "Advanced" },
+      { name: "Matplotlib", level: "Advanced" },
+      { name: "Scikit-learn", level: "Intermediate" },
+      { name: "NumPy", level: "Advanced" },
+    ],
+  },
+  {
+    icon: BarChart3,
+    title: "Tools & Platforms",
+    skills: [
+      { name: "Git & GitHub", level: "Advanced" },
+      { name: "VS Code", level: "Advanced" },
+      { name: "MySQL", level: "Intermediate" },
       { name: "MongoDB", level: "Intermediate" },
-      { name: "REST APIs", level: "Intermediate" },
+      { name: "Power BI", level: "Intermediate" },
     ],
   },
 ];

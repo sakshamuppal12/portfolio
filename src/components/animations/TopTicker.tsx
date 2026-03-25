@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 export const TopTicker = () => {
-  const text = "⚡ Currently Building: Real-Time Chat Application — WebSockets · React · Node.js · MongoDB ⚡";
+  const text = "⚡ Currently Building: Zomato Delivery Performance Analysis — Python · Pandas · Scikit-learn · Power BI ⚡";
   
   // Clone the text multiple times to ensure seamless infinite scrolling
   const tickerContent = Array(10).fill(text).join("        ");

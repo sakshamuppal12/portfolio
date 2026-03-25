@@ -6,25 +6,25 @@ const timelineData = [
   {
     icon: GraduationCap,
     title: "Education",
-    description: "Started B.Tech CS at LPU. Mastered core Data Structures.",
-    year: "2022",
-  },
-  {
-    icon: BrainCircuit,
-    title: "First ML Project",
-    description: "Built and deployed an AI-powered prediction model.",
+    description: "Started B.Tech CS at LPU. Built strong foundation in programming and data structures.",
     year: "2023",
   },
   {
     icon: Code,
-    title: "Key Skills Acquired",
-    description: "Deepened expertise in Python, TensorFlow, and full-stack integration.",
+    title: "Full-Stack Development",
+    description: "Built Smart Loan + CRM System using Flask, SQL, and Bootstrap.",
     year: "2024",
+  },
+  {
+    icon: BrainCircuit,
+    title: "ML & Data Science",
+    description: "Completed Python & ML internship at CodSoft. Built Iris Classification and Spam Detection models.",
+    year: "2025",
   },
   {
     icon: Target,
     title: "Current Focus",
-    description: "Solving real problems with scalable Data Science architectures.",
+    description: "Zomato Delivery Analysis, cloud certifications, and solving 100+ DSA problems.",
     year: "Present",
   },
 ];

@@ -44,7 +44,7 @@ export const AboutSection = () => {
                   <h3 className="text-xl font-bold text-foreground">Mission & Impact</h3>
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
-                  I'm a data-driven engineer focused on building <span className="text-primary font-semibold">machine learning systems</span> that create measurable impact. Currently in my 3rd Year of B.Tech CS at LPU, I bridge the gap between theoretical algorithms and scalable production pipelines.
+                  I'm a versatile engineer focused on building <span className="text-primary font-semibold">full-stack applications and ML systems</span> that create measurable impact. Currently pursuing my B.Tech CS at LPU, I bridge the gap between modern web development and data-driven machine learning solutions.
                 </p>
               </div>
             </FadeInUp>
@@ -58,7 +58,7 @@ export const AboutSection = () => {
                   <h3 className="text-xl font-bold text-foreground">Technical Approach</h3>
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
-                  My workflow primarily relies on Python and TensorFlow for deep learning, paired with modern web stacks (MERN/React) to deliver end-to-end applications. Visualizing complex data and extracting actionable insights is my core strength.
+                  My workflow relies on React.js and Node.js for web development, Python and Flask for backend services, and Scikit-learn for machine learning. I build end-to-end applications from interactive dashboards to prediction systems with data visualization.
                 </p>
               </div>
             </FadeInUp>
@@ -72,7 +72,7 @@ export const AboutSection = () => {
                   <h3 className="text-xl font-bold text-foreground">Core Values</h3>
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
-                  Clean architecture, continuous iteration, and solving real-world problems. Whether writing API endpoints or tuning ML hyperparameters, I prioritize maintainable code and collaborative environments.
+                  Clean architecture, continuous iteration, and solving real-world problems. Whether building CRM systems, analyzing delivery data, or tuning ML models, I prioritize maintainable code and collaborative teamwork.
                 </p>
               </div>
             </FadeInUp>
@@ -84,7 +84,7 @@ export const AboutSection = () => {
                 transition={{ duration: 0.2 }}
               >
                 <MapPin className="text-secondary" size={18} />
-                <span className="text-sm font-medium">Based in Nalagarh, India • Open to opportunities</span>
+                <span className="text-sm font-medium">Based in Punjab, India • Open to opportunities</span>
               </motion.div>
             </FadeInUp>
           </div>

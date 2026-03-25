@@ -1,12 +1,12 @@
 import { useState, useEffect, useCallback } from "react";
 
 const typingTexts = [
-  "I build ML models with 99.76% accuracy.",
-  "I detect network intrusions with Random Forest.",
-  "I analyze data with Pandas & Scikit-Learn.",
-  "I build real-time apps with WebSockets.",
-  "I solve DSA problems — LeetCode 1495 rating.",
-  "I turn raw data into actionable insights.",
+  "I build full-stack web applications.",
+  "I develop ML models for real-world problems.",
+  "I analyze data with Python & Scikit-Learn.",
+  "I craft responsive UIs with React & Tailwind.",
+  "I solve 100+ DSA problems on LeetCode.",
+  "I turn complex data into actionable insights.",
 ];
 
 export const useTypingEffect = (typeSpeed = 100, deleteSpeed = 50, pauseDuration = 2000) => {

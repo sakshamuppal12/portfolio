@@ -5,28 +5,28 @@ import { AnimatedBadge } from "@/components/animations/AnimatedBadge";
 
 const achievements = [
   {
+    icon: <CheckCircle2 size={24} className="text-primary" />,
+    iconBg: "bg-primary/10",
+    title: "DSA Problems Solved",
+    valueComponent: <AnimatedBadge targetNumber={100} suffix="+" />,
+    description: "Solved 100+ problems on LeetCode, HackerRank, GeeksforGeeks, enhancing problem-solving skills.",
+    glowColor: "hsl(var(--primary))",
+  },
+  {
     icon: <Star size={24} className="text-[#F59E0B]" />,
     iconBg: "bg-[#F59E0B]/10",
-    title: "HackerRank Java",
-    value: "4 Star",
-    description: "Achieved persistent 4-star rating in Java problem solving.",
-    glowColor: "var(--color-yellow-500)", // Using standard tailwind yellow
+    title: "Python Certification",
+    value: "HackerRank",
+    description: "Earned a Python Certification badge on HackerRank.",
+    glowColor: "var(--color-yellow-500)",
   },
   {
     icon: <Flame size={24} className="text-[#F97316]" />,
     iconBg: "bg-[#F97316]/10",
-    title: "LeetCode Peak Rating",
-    value: "1495",
-    description: "Consistent participant in weekly and biweekly contests.",
-    glowColor: "var(--color-orange-500)", // Using standard tailwind orange
-  },
-  {
-    icon: <CheckCircle2 size={24} className="text-primary" />,
-    iconBg: "bg-primary/10",
-    title: "DSA Problems Solved",
-    valueComponent: <AnimatedBadge targetNumber={90} suffix="+" />,
-    description: "Mastered fundamental concepts in arrays, trees, and dynamic programming.",
-    glowColor: "hsl(var(--primary))",
+    title: "LeetCode Coding Streak",
+    value: "50 Days",
+    description: "Achieved 50-Day Coding Streak Badge on LeetCode.",
+    glowColor: "var(--color-orange-500)",
   },
 ];
 
