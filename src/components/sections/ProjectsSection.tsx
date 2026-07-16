@@ -27,7 +27,7 @@ const projects = [
     description:
       "Developed a full-stack loan management and CRM system using Flask and SQL. Implemented secure user authentication and role-based access control. Integrated ML model to predict loan eligibility and default risk with interactive dashboards.",
     technologies: ["Python", "Flask", "SQL", "Bootstrap", "Scikit-learn", "HTML"],
-    github: "https://github.com/gurveersingh25/smart-loan-crm",
+    github: "https://github.com/sakshamuppal12/smart-loan-crm",
     demo: "https://smart-loan-crm-9c860c8ee5b7.herokuapp.com/",
   },
 ];
