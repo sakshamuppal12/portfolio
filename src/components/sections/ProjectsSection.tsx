@@ -13,7 +13,7 @@ const projects = [
     description:
       "Performed exploratory data analysis on a Zomato delivery dataset to evaluate delivery performance and agent efficiency. Cleaned, processed, and transformed data using Python and Excel. Built a ML classification model to predict delivery success and delay risk.",
     technologies: ["Python", "Pandas", "Matplotlib", "Scikit-learn", "Power BI", "Excel"],
-    github: "https://github.com/sakshamuppal12",
+    github: "https://github.com/sakshamuppal12/zomato-delivery-performance-prediction-system",
     demo: "#",
     badgeComponent: <AnimatedBadge targetNumber={95} suffix="% Analysis" />,
   },
